@@ -1,0 +1,188 @@
+/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+/* ---- Header ---- */
+.header {
+  background-color: #2c3e50;
+  color: white;
+  padding: 14px 0;
+}
+
+.header-isi {
+  width: 90%;
+  max-width: 960px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header h2 {
+  font-size: 1.2rem;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-menu a {
+  color: white;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.nav-menu a:hover {
+  text-decoration: underline;
+}
+
+/* ---- Section Home ---- */
+.section-home {
+  width: 90%;
+  max-width: 960px;
+  margin: 40px auto;
+  background-color: white;
+  padding: 30px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.section-home h1 {
+  font-size: 1.6rem;
+  margin-bottom: 12px;
+  color: #2c3e50;
+}
+
+.section-home p {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+.tombol {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 9px 20px;
+  background-color: #2c3e50;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.tombol:hover {
+  background-color: #1a252f;
+}
+
+/* ---- Section Tentang ---- */
+.section-tentang {
+  width: 90%;
+  max-width: 960px;
+  margin: 30px auto;
+  background-color: white;
+  padding: 30px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.section-tentang h2 {
+  font-size: 1.3rem;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.section-tentang hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin-bottom: 16px;
+}
+
+.section-tentang p {
+  margin-bottom: 6px;
+  line-height: 1.6;
+}
+
+/* ---- Section Kontak / Form ---- */
+.section-kontak {
+  width: 90%;
+  max-width: 960px;
+  margin: 30px auto;
+  background-color: white;
+  padding: 30px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.section-kontak h2 {
+  font-size: 1.3rem;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.section-kontak hr {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin-bottom: 14px;
+}
+
+.form-row {
+  margin-bottom: 16px;
+}
+
+.form-row label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.form-row input,
+.form-row textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  font-family: Arial, sans-serif;
+  background-color: #fafafa;
+}
+
+.form-row input:focus,
+.form-row textarea:focus {
+  outline: none;
+  border-color: #2c3e50;
+}
+
+.tombol-kirim {
+  padding: 9px 22px;
+  background-color: #2c3e50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.tombol-kirim:hover {
+  background-color: #1a252f;
+}
+
+/* ---- Footer ---- */
+.footer {
+  background-color: #2c3e50;
+  color: #ccc;
+  text-align: center;
+  padding: 16px;
+  font-size: 0.85rem;
+  margin-top: 40px;
+}
