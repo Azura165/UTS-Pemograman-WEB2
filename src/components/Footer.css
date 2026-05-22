@@ -1,0 +1,43 @@
+/* ===========================
+   Footer Component Styles
+   =========================== */
+.footer {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+  color: rgba(255,255,255,0.8);
+  text-align: center;
+  padding: 28px 20px;
+  margin-top: 60px;
+}
+
+.footer-content {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.footer-brand {
+  font-size: 1rem;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 6px;
+}
+
+.footer-text {
+  font-size: 0.82rem;
+  line-height: 1.7;
+  color: rgba(255,255,255,0.7);
+}
+
+.footer-divider {
+  width: 40px;
+  height: 2px;
+  background: rgba(255,255,255,0.3);
+  margin: 12px auto;
+  border-radius: 2px;
+}
+
+.footer-copy {
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.5);
+  margin-top: 8px;
+}

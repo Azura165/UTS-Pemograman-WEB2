@@ -1,89 +1,16 @@
 <!DOCTYPE html>
 <html lang="id">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Website Radithya Zulifa</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-  <!-- Header -->
-  <div class="header">
-    <div class="header-isi">
-      <h2>Radithya Zulifa</h2>
-      <ul class="nav-menu">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#tentang">Tentang</a></li>
-        <li><a href="#kontak">Kontak</a></li>
-      </ul>
-    </div>
-  </div>
-
-  <!-- Konten Home -->
-  <div id="home" class="section-home">
-    <h1>Selamat Datang di Website Saya</h1>
-    <p>Nama saya <strong>Radithya Zulifa</strong>, mahasiswa jurusan TRPL semester 4.</p>
-    <p>Website ini dibuat sebagai tugas UTS mata kuliah Pemrograman Web 2.</p>
-    <a href="#kontak" class="tombol">Hubungi Saya</a>
-  </div>
-
-  <!-- Tentang -->
-  <div id="tentang" class="section-tentang">
-    <h2>Tentang Saya</h2>
-    <hr>
-    <p><strong>Nama:</strong> Radithya Zulifa</p>
-    <p><strong>Jurusan:</strong> Teknologi Rekayasa Perangkat Lunak (TRPL)</p>
-    <p><strong>Semester:</strong> 4</p>
-    <p><strong>Mata Kuliah:</strong> Pemrograman Web 2</p>
-    <br>
-    <p>
-      Saya seorang mahasiswa yang sedang belajar pengembangan web. 
-      Di semester ini saya mempelajari berbagai konsep web seperti HTML, CSS, JavaScript, dan lainnya.
-    </p>
-  </div>
-
-  <!-- Form Kontak -->
-  <div id="kontak" class="section-kontak">
-    <h2>Form Kontak</h2>
-    <hr>
-    <p>Silakan isi form di bawah ini jika ingin menghubungi saya.</p>
-    <br>
-
-    <form id="formKontak" onsubmit="kirimPesan(event)">
-      <div class="form-row">
-        <label for="nama">Nama Lengkap:</label>
-        <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap">
-      </div>
-
-      <div class="form-row">
-        <label for="email">Email:</label>
-        <input type="email" id="email" name="email" placeholder="Masukkan email">
-      </div>
-
-      <div class="form-row">
-        <label for="judul">Judul Pesan:</label>
-        <input type="text" id="judul" name="judul" placeholder="Masukkan judul pesan">
-      </div>
-
-      <div class="form-row">
-        <label for="pesan">Pesan:</label>
-        <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis pesan di sini"></textarea>
-      </div>
-
-      <button type="submit" class="tombol-kirim">Kirim Pesan</button>
-    </form>
-
-    <p id="notif-sukses" style="display:none; color:green; margin-top:12px;">
-      Pesan berhasil dikirim, terima kasih!
-    </p>
-  </div>
-
-  <!-- Footer -->
-  <div class="footer">
-    <p>&copy; 2026 Radithya Zulifa - TRPL Semester 4 | UTS Pemrograman Web 2</p>
-  </div>
-
-  <script src="script.js"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Website personal Radithya Zulifa - Mahasiswa TRPL Semester 4. Tugas UTS Pemrograman Web 2." />
+    <title>Website Radithya Zulifa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
 </html>
